@@ -87,8 +87,8 @@
             "sources": [
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/61/bd/60a5af5dc7c3f94a0a2c2afa9b2ed133a6ffa57399908e8319cfd7d2e89d/electrum_aionostr-0.1.0.tar.gz",
-                    "sha256": "3774f8e8312388272e10851a869c9f4d3d4a54d8d564851c36e2dc40297bec84"
+                    "url": "https://files.pythonhosted.org/packages/40/ff/2ab82e8350b1e5caffa4c191fc20a655031925cd39f7dec9cbc1b029e592/electrum_aionostr-0.2.0.tar.gz",
+                    "sha256": "2b98edffa1a049c6574b383263bc7193ee37534bb236a96b1ec62fa7828f21e0"
                 }
             ]
         },
@@ -106,13 +106,13 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.electrum.org/4.8.4/Electrum-4.8.4.tar.gz",
-                    "sha256": "b3cbeefe37e84f62f6cec096eec28085d7a99097841eb96c9ee3e9bec20b0367",
+                    "url": "https://download.electrum.org/4.9.0/electrum-4.9.0.tar.gz",
+                    "sha256": "7a95be4b0f68b5e20dd160c00d17294bc5367841c8ec1bf2440efd5184f1ecdf",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 10602,
                         "version-pattern": "^([\\d.]+)$",
-                        "url-template": "https://download.electrum.org/$version/Electrum-$version.tar.gz"
+                        "url-template": "https://download.electrum.org/$version/electrum-$version.tar.gz"
                     }
                 },
                 {

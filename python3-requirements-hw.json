@@ -40,13 +40,13 @@
             "name": "python3-libusb1",
             "buildsystem": "simple",
             "build-commands": [
-                "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"libusb1==3.3.1\" --no-build-isolation"
+                "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"libusb1==3.4.0\" --no-build-isolation"
             ],
             "sources": [
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/10/f7/4577cfc55c9520ecab5563173e83235382ac7980c8c2c08d6c9f7ef9e615/libusb1-3.3.1-py3-none-any.whl",
-                    "sha256": "808c9362299dcee01651aa87e71e9d681ccedb27fc4dbd70aaf14e245fb855f1"
+                    "url": "https://files.pythonhosted.org/packages/d4/64/d4b59444e4d3b6979aa5eb58840634465a24b41a9ab03dcf8434c9b89551/libusb1-3.4.0-py3-none-any.whl",
+                    "sha256": "e83d034e44c3efe1c4599c6281d34bca50a38c12cab3b7b6217d583161a01ffd"
                 }
             ]
         },
@@ -82,7 +82,7 @@
             "name": "python3-bitbox02",
             "buildsystem": "simple",
             "build-commands": [
-                "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"bitbox02==7.0.0\" --no-build-isolation"
+                "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"bitbox02==8.0.0\" --no-build-isolation"
             ],
             "sources": [
                 {
@@ -107,8 +107,8 @@
                 },
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/ea/a2/f62f1e9d49017d3a315756939ec8a6544c8155b33ef1046c77d1d132ba20/bitbox02-7.0.0-py3-none-any.whl",
-                    "sha256": "4b5b8422b94390b09962a4a93f4a9861429c093eb0f0b6c2d7661bbc1dd0e242"
+                    "url": "https://files.pythonhosted.org/packages/ce/d3/5421a8550a3ba9c7c853d2bd1154dc898b5372ad87d0d0abad9651a90a64/bitbox02-8.0.0-py3-none-any.whl",
+                    "sha256": "54be3d76fddbed16cc88f25be6b8706c6a5714d863d95946477ca03cd1262809"
                 }
             ]
         },
@@ -130,7 +130,7 @@
             "name": "python3-ckcc-protocol",
             "buildsystem": "simple",
             "build-commands": [
-                "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"ckcc-protocol==1.5.0\" --no-build-isolation"
+                "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"ckcc-protocol==1.6.0\" --no-build-isolation"
             ],
             "sources": [
                 {
@@ -140,8 +140,8 @@
                 },
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/6c/a7/012965632c5936d20f7caa5abdf5ed215745a96d1ffe19cb21782fd2f22e/ckcc_protocol-1.5.0-py3-none-any.whl",
-                    "sha256": "7ca2e7660d2d321195856bf9b7402ac7ff7bf088e8f79c007b9ec6244fbf73c4"
+                    "url": "https://files.pythonhosted.org/packages/53/fa/f331ac2e5cbd43f19d9051a5f16c314e32ef6834ed012bdd70b7b59073d2/ckcc_protocol-1.6.0-py3-none-any.whl",
+                    "sha256": "594265953a4d12bdf1e237ebea3b4a4e05c4fa4ca198ba4795a704a5dc4c8227"
                 }
             ]
         },
@@ -149,7 +149,7 @@
             "name": "python3-ledger-bitcoin",
             "buildsystem": "simple",
             "build-commands": [
-                "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"ledger-bitcoin==0.4.1\" --no-build-isolation"
+                "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"ledger-bitcoin==0.4.2\" --no-build-isolation"
             ],
             "sources": [
                 {
@@ -159,8 +159,8 @@
                 },
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/b0/7b/7cf6f454a93be53792f4583f3de54039d4e278b661e6d48805d9e5ec811b/ledger_bitcoin-0.4.1-py3-none-any.whl",
-                    "sha256": "b1fe1cdfd0f869f1e27968118832b11708904f71840b0a97219a0492ce1a7002"
+                    "url": "https://files.pythonhosted.org/packages/3b/81/ad5eda028301ffd10185f18486f7f8dcab256bcbd28c137b7d7f1637af70/ledger_bitcoin-0.4.2-py3-none-any.whl",
+                    "sha256": "3397e3d7e42e1894dd594f815084327a650bf79a1aaec9c127f683de3a3b12ca"
                 }
             ]
         },
@@ -192,27 +192,13 @@
                 },
                 {
                     "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/db/8f/61959034484a4a7c527811f4721e75d02d653a35afb0b6054474d8185d4c/charset_normalizer-3.4.7-py3-none-any.whl",
-                    "sha256": "3dce51d0f5e7951f8bb4900c257dad282f49190fdbebecd4ba99bcc41fef404d"
+                    "url": "https://files.pythonhosted.org/packages/fc/ad/d07d7862a62ffa6d79d68074d14823243dd235a77c45262acbf6adeb28bf/charset_normalizer-3.5.2-py3-none-any.whl",
+                    "sha256": "b6b751274acb69d77b3323d6b7dbaa3c7fdfc1eb829b7eb61d262f32e1af9685"
                 },
                 {
                     "type": "file",
                     "url": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
                     "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0"
-                }
-            ]
-        },
-        {
-            "name": "python3-safet",
-            "buildsystem": "simple",
-            "build-commands": [
-                "pip3 install --verbose --exists-action=i --no-index --find-links=\"file://${PWD}\" --prefix=${FLATPAK_DEST} \"safet==0.1.5\" --no-build-isolation --no-deps"
-            ],
-            "sources": [
-                {
-                    "type": "file",
-                    "url": "https://files.pythonhosted.org/packages/ce/64/c2e3828b385cdfec690e9d776222f80af83545a4fd6da0c2bf0b742305de/safet-0.1.5-py3-none-any.whl",
-                    "sha256": "f966a23243312f64d14c7dfe02e8f13f6eeba4c3f51341f2c11ae57831f07de3"
                 }
             ]
         },
